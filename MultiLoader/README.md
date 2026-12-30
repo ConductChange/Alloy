@@ -31,4 +31,4 @@ Installing for 1.8 to 1.12.1 downloads one small file with names of the game's p
 
 ## Licenses
 
-Alloy's own code is [All Rights Reserved](LICENSE): use it, run servers with it, put the unchanged file in mod packs. The parts from Forge and NeoForge are LGPL 2.1, and their source is in the file `lgpl-source.zip` of every release. All parts by others are named in [CREDITS.md](CREDITS.md).
+Alloy's own code is [All Rights Reserved](LICENSE): use it, run servers with it, put the unchanged file in mod packs. The parts from Forge and NeoForge are LGPL 2.1, and their source is in the file `alloy-multiloader-...-lgpl-source.zip` of every release. All parts by others are named in [CREDITS.md](CREDITS.md).

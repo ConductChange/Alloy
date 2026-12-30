@@ -20,4 +20,8 @@ These are test versions. Make a copy of worlds you care about first.
 - [releases](releases): all versions, and the list the launcher reads
 - [Report a problem](https://github.com/ConductChange/Alloy/issues)
 
+## License
+
+Alloy is All Rights Reserved, Copyright (c) 2026 ConductChange. You may use it, run servers with it, make mods for it and put the unchanged MultiLoader or Alloy Client file in mod packs. You may not sell it, copy its code or publish changed versions. The full text is in [LICENSE](LICENSE). Parts by others keep their own licenses, see [LICENSES.md](LICENSES.md).
+
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
