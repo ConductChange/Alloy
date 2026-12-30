@@ -81,6 +81,10 @@
       } }
   ],
   "client": [
+    { "version": "0.1.1", "date": "2026-12-29", "test": true,
+      "file": { "url": "https://github.com/ConductChange/Alloy/releases/download/client-0.1.1/alloy-client-1.21.11.jar", "size": 1731224, "sha512": "acfb4aeb5607923743b4cab0eeb357e23168573ea08fa0aa11f5cbca71197dd934ece042a480aff2a26fd2346decea13f401575ec544a6b667065aac48bce589" },
+      "multi": { "url": "https://github.com/ConductChange/Alloy/releases/download/client-0.1.1/alloy-client-1.21.11-multiloader.jar", "size": 1745592, "sha512": "17096a2ef36293e3ac28a8f77b59cb457295a702294ef84c499a09c26dc6c600af93ece8973009fd504a2c573435b7603964eca5c9563b7b32cfdfb59f99388b" },
+      "minecraft": { "1.21.11": "vanilla multiloader" } },
     { "version": "0.1.0", "date": "2026-12-25", "test": true,
       "file": { "url": "https://github.com/ConductChange/Alloy/releases/download/client-0.1.0/alloy-client-1.21.11.jar", "size": 1731224, "sha512": "acfb4aeb5607923743b4cab0eeb357e23168573ea08fa0aa11f5cbca71197dd934ece042a480aff2a26fd2346decea13f401575ec544a6b667065aac48bce589" },
       "minecraft": { "1.21.11": "vanilla" } }

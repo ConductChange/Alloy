@@ -12,7 +12,7 @@ These are test versions. Make a copy of worlds you care about first.
 |---|---|---|---|
 | Launcher | Makes instances, finds mods, starts the game | [0.4.1](https://github.com/ConductChange/Alloy/releases/tag/launcher-0.4.1) | [Installer](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.1/Alloy-Setup.exe), [without installing](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.1/Alloy-Launcher.exe) |
 | MultiLoader | Runs Fabric, NeoForge and Forge mods, Minecraft 1.8 to 26.4.1 | [49.1 test](https://github.com/ConductChange/Alloy/releases/tag/multiloader-49.1) | [Jar](https://github.com/ConductChange/Alloy/releases/download/multiloader-49.1/alloy-multiloader-49.1.jar) |
-| Client | HUD and menu for plain Minecraft 1.21.11 | [0.1.0 test](https://github.com/ConductChange/Alloy/releases/tag/client-0.1.0) | [Jar](https://github.com/ConductChange/Alloy/releases/download/client-0.1.0/alloy-client-1.21.11.jar) |
+| Client | HUD and menus for Minecraft 1.21.11, with MultiLoader or without | [0.1.1 test](https://github.com/ConductChange/Alloy/releases/tag/client-0.1.1) | [Plain game](https://github.com/ConductChange/Alloy/releases/download/client-0.1.1/alloy-client-1.21.11.jar), [MultiLoader](https://github.com/ConductChange/Alloy/releases/download/client-0.1.1/alloy-client-1.21.11-multiloader.jar) |
 
 ## In this repository
 
