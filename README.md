@@ -2,7 +2,7 @@
 
 A Minecraft launcher, a mod loader for Fabric, NeoForge and Forge mods, and a client.
 
-**[Download Alloy Setup for Windows](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.0/Alloy-Setup.exe)**. The launcher gets MultiLoader and the Alloy Client by itself.
+**[Download Alloy Setup for Windows](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.1/Alloy-Setup.exe)**. The launcher gets MultiLoader and the Alloy Client by itself, and keeps everything up to date.
 
 These are test versions. Make a copy of worlds you care about first.
 
@@ -10,7 +10,7 @@ These are test versions. Make a copy of worlds you care about first.
 
 | | What it is | Version | Download |
 |---|---|---|---|
-| Launcher | Makes instances, finds mods, starts the game | [0.4.0](https://github.com/ConductChange/Alloy/releases/tag/launcher-0.4.0) | [Installer](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.0/Alloy-Setup.exe), [without installing](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.0/Alloy-Launcher.exe) |
+| Launcher | Makes instances, finds mods, starts the game | [0.4.1](https://github.com/ConductChange/Alloy/releases/tag/launcher-0.4.1) | [Installer](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.1/Alloy-Setup.exe), [without installing](https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.1/Alloy-Launcher.exe) |
 | MultiLoader | Runs Fabric, NeoForge and Forge mods, Minecraft 1.8 to 26.4.1 | [49.1 test](https://github.com/ConductChange/Alloy/releases/tag/multiloader-49.1) | [Jar](https://github.com/ConductChange/Alloy/releases/download/multiloader-49.1/alloy-multiloader-49.1.jar) |
 | Client | HUD and menu for plain Minecraft 1.21.11 | [0.1.0 test](https://github.com/ConductChange/Alloy/releases/tag/client-0.1.0) | [Jar](https://github.com/ConductChange/Alloy/releases/download/client-0.1.0/alloy-client-1.21.11.jar) |
 
