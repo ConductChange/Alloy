@@ -2,8 +2,8 @@
   "format": 1,
   "launcher": [
     { "version": "0.4.0", "date": "2026-12-29", "test": true,
-      "file": { "url": "https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.0/Alloy-Setup.exe", "size": 5959168, "sha512": "43627febb1299f4ce749c05c5034ee662ec4b7c24af0c766dbe90ae09594fd7f302e6a193eba23716ee425f546f1fa7caa43fa10da9feeacc0ff3e5b3edab31e" },
-      "portable": { "url": "https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.0/Alloy-Launcher.exe", "size": 5572608, "sha512": "e841989059a2f27ce76de01ec1a6bc98851034049c2488650aa7caccd788ccd48d863369da746b27dfc086bb7b227da2406c8650c186e6c2631624dfffb719d4" } }
+      "file": { "url": "https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.0/Alloy-Setup.exe", "size": 5961216, "sha512": "4823720685f8e2d54810175e2632ed89a9b58e8906388c023355591706e63dec7dae588e1047d9d787aa78629fc7dd3f47a38395f2f650107df2eaa1bde28d6e" },
+      "portable": { "url": "https://github.com/ConductChange/Alloy/releases/download/launcher-0.4.0/Alloy-Launcher.exe", "size": 5573632, "sha512": "47aefcc1d2b9d66ae83c6f1eb9b4f5ceed64bc571a1dcb75040c86c157077fefdf7c2ea20aff523b11cba33899d69251a300f7f11ec77bf377ce846f9d0dbb6f" } }
   ],
   "multiloader": [
     { "version": "49.1", "date": "2026-12-29", "test": true,
