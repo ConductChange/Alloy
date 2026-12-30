@@ -1,0 +1,24 @@
+Alloy
+Copyright (c) 2026 ConductChange. All rights reserved.
+
+This covers Alloy's own code: the loader and the optimizer. It does not cover
+the parts listed in CREDITS.md, which stay under their own licenses.
+
+You may:
+- download Alloy from its official releases and use it, also on servers
+- write mods for Alloy and publish them under any license you like
+- include the unchanged Alloy file in a mod pack, free of charge, with a link
+  to the official releases
+
+You may not, without written permission:
+- publish changed versions of Alloy
+- copy Alloy's own code into other projects
+- sell Alloy or access to it
+
+The parts under the LGPL may be changed and replaced for your own use, and you
+may take Alloy apart as far as that is needed to do so and to find faults in
+those changes. Nothing here limits the rights that the licenses in CREDITS.md
+give you.
+
+Alloy comes without any warranty. The author is not liable for damage that
+comes from using it, as far as the law allows this.
